@@ -1,7 +1,3 @@
-</head>
-<body>
-    <h1>Wordle</h1>
-    <p>Fully functional terminal-based Wordle game with graphics. Includes an algorithmically built solver bot with over 95% success rate. Efficiency tools attached for analyzing specific data within the game.</p>
+# Wordle
 
-</body>
-
+A terminal version of Wordle in Python, with colored feedback on each guess. It also includes a solver bot that wins over 95% of games, plus some tools for analyzing game data.
